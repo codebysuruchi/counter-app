@@ -15,7 +15,7 @@ The goal was to practice **React state management** with `useState` and `useEffe
 
 ## 🔗 Links
 - **GitHub Repository:** (https://github.com/codebysuruchi/counter-app)
-- **Live Demo:** (https://your-live-demo-link.com)
+- **Live Demo:** (https://counter-app-indol-ten.vercel.app/)
 
 ## 🛠 Technologies Used
 - **React** – Frontend framework for building UI
